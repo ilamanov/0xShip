@@ -22,6 +22,13 @@ On-chain Battleship Game
  providing only the hash of the fleet. This is so that opponents don't
  know each other's fleet before the battle begins).
 
+### Available Generals:
+- **RandomGeneral** - Fires at random cells using hash-based entropy
+- **DFSGeneral** - Uses depth-first search to track hits
+- **HunterGeneral** - Hunts for ships after scoring a hit
+- **SweeperGeneral** - Sweeps the board systematically
+- **FlankerGeneral** - Targets the board perimeter first, then collapses inward
+
 ### How to play:
 
 [Directions](https://twitter.com/nazar_ilamanov/status/1585055440123359232)
